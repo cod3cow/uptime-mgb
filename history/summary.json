@@ -579,20 +579,21 @@
     "url": "https://www.migrosindustrie.ch/",
     "icon": "https://icons.duckduckgo.com/ip3/www.migrosindustrie.ch.ico",
     "slug": "migrosindustrie-ch",
-    "status": "up",
+    "status": "down",
     "uptime": "99.80%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 1716,
-    "timeDay": 1560,
-    "timeWeek": 1781,
-    "timeMonth": 1715,
-    "timeYear": 1729,
+    "time": 1713,
+    "timeDay": 1144,
+    "timeWeek": 1617,
+    "timeMonth": 1670,
+    "timeYear": 1726,
     "dailyMinutesDown": {
       "2026-06-09": 40,
-      "2026-06-20": 28
+      "2026-06-20": 28,
+      "2026-12-17": 1
     }
   },
   {
